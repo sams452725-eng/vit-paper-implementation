@@ -1,0 +1,13 @@
+# 참고용 하이퍼파라미터 (train.py 인자와 1:1 대응)
+model: vit_tiny
+dataset: cifar10
+epochs: 200
+batch_size: 128
+lr: 0.001
+weight_decay: 0.05
+warmup_epochs: 10
+label_smoothing: 0.1
+drop_path: 0.1
+randaugment: true
+mixup: true
+amp: true
